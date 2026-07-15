@@ -1,0 +1,14 @@
+.home{
+    padding:30px;
+}
+
+.home h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.home p{
+    text-align:center;
+    color:gray;
+    margin-bottom:40px;
+}

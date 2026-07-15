@@ -1,0 +1,20 @@
+.navbar{
+    background:#1f2937;
+    color:white;
+    padding:18px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar div{
+    display:flex;
+    gap:20px;
+}
+
+.counts span{
+    background:#374151;
+    padding:8px 14px;
+    border-radius:20px;
+}
