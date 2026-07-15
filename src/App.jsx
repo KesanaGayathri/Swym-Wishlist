@@ -13,7 +13,7 @@ function App() {
   return (
     <WishlistProvider>
 
-      <BrowserRouter>
+      <BrowserRouter basename="/Swym-Wishlist">
 
         <Navbar />
 
